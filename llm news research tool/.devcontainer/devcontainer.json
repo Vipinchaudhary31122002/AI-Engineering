@@ -1,0 +1,35 @@
+{
+  "name": "llm-news-research-tool",
+
+  "dockerComposeFile": "../docker/docker-compose.dev.yml",
+  "service": "app",
+  "workspaceFolder": "/app",
+
+  "features": {
+    "ghcr.io/devcontainers/features/git:1": {},
+    "ghcr.io/devcontainers/features/github-cli:1": {},
+    "ghcr.io/devcontainers/features/common-utils:2": {
+        "installZsh": false
+    }
+  },
+
+  "customizations": {
+    "vscode": {
+      "extensions": [
+        "ms-python.python",
+        "esbenp.prettier-vscode",
+        "ms-toolsai.jupyter",
+        "christian-kohler.path-intellisense",
+        "mechatroner.rainbow-csv",
+        "oderwat.indent-rainbow",
+        "njpwerner.autodocstring",
+        "ms-python.black-formatter",
+        "ms-python.vscode-pylance",
+        "njqdev.vscode-python-typehint",
+        "littlefoxteam.vscode-python-test-adapter",
+        "ms-python.debugpy",
+        "ms-python.isort"
+      ]
+    }
+  }
+}
